@@ -60,13 +60,18 @@ API 地址：http://localhost:9000（用于应用程序连接）
 ## 设置存储桶为公开
 
 ```
-# 设置别名
-podman exec 654e90abf747 mc alias set suanfa8 http://localhost:9000 minioadmin minioadmin
+# 设置别名，默认「local」的用户名和密码为空
+podman exec 654e90abf747 mc alias set local http://localhost:9000 minioadmin minioadmin
 # 列出所有别名
 podman exec 654e90abf747 mc alias list
 # 设置匿名可访问
-podman exec 654e90abf747 mc anonymous set public suanfa8/suanfa8
+podman exec 654e90abf747 mc anonymous set public local/suanfa8
+
+# 删除别名
+podman exec 654e90abf747 mc alias remove suanfa8
 ```
+
+参考资料：https://min-io.cn/docs/minio/linux/reference/minio-mc/mc-alias-remove.html
 
 
 
