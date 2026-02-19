@@ -1,4 +1,4 @@
-
+## docker-compose 文件
 
 ```yaml
 version: '3.8'
@@ -42,6 +42,8 @@ networks:
     driver: bridge
 ```
 
+## 启动服务
+
 * 启动：`podman-compose up -d`
 
 
@@ -54,5 +56,17 @@ networks:
 API 地址：http://localhost:9000（用于应用程序连接）
 
 如果您需要修改用户名和密码，请更改环境变量中的 `MINIO_ROOT_USER` 和 `MINIO_ROOT_PASSWORD` 值。
+
+## 设置存储桶为公开
+
+```
+# 设置别名
+podman exec 654e90abf747 mc alias set suanfa8 http://localhost:9000 minioadmin minioadmin
+# 列出所有别名
+podman exec 654e90abf747 mc alias list
+# 设置匿名可访问
+podman exec 654e90abf747 mc anonymous set public suanfa8/suanfa8
+```
+
 
 
