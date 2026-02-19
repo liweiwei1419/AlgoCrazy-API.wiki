@@ -73,5 +73,21 @@ podman exec 654e90abf747 mc alias remove suanfa8
 
 参考资料：https://min-io.cn/docs/minio/linux/reference/minio-mc/mc-alias-remove.html
 
+## 创建访问密钥
+
+```
+podman exec 654e90abf747 mc admin accesskey create local/
+```
+
+控制台返回：
+
+```
+Access Key: 5MEPBPTFDHL4E292Y698
+Secret Key: DmkvEy1wTSYABz+zGeWpPKzJzdPrc+2pLuAIbf6K
+Expiration: NONE
+Name:
+Description:
+```
+
 
 
