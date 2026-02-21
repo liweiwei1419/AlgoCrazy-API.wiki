@@ -90,4 +90,16 @@ Description:
 ```
 
 
+## 常用命令总结
 
+新设置的存储桶以后，只需要执行以下命令，就可以把存储桶设置为「公开」。
+
+
+```
+podman exec 654e90abf747 mc anonymous set public local/crazy
+```
+
+**说明**
+
+* `local` 为仓库的别名
+* `crazy` 为存储桶名
