@@ -103,3 +103,12 @@ podman exec 654e90abf747 mc anonymous set public local/crazy
 
 * `local` 为仓库的别名
 * `crazy` 为存储桶名
+
+
+## Linux 操作（腾讯云测试服务器）
+
+停止服务
+
+```
+sudo systemctl stop minio
+```
